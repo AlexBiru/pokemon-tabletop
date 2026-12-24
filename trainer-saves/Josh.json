@@ -1,0 +1,169 @@
+{
+  "name": "Yondel",
+  "level": 2,
+  "money": 80,
+  "ability": "Verdant Bond",
+  "abilityText": "Pokémon receive an additional +3 HP whenever healed.",
+  "notes": "",
+  "stats": [
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "bonus": "",
+  "bag": [
+    {
+      "name": "Poké Ball",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "name": "Dive Ball",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "name": "Poison cure",
+      "qty": 0,
+      "note": "Quantity unspecified in source"
+    }
+  ],
+  "party": [
+    {
+      "name": "Rowlet",
+      "level": 14,
+      "max": 30,
+      "hp": 30,
+      "stats": [
+        17,
+        8,
+        12,
+        7,
+        7
+      ],
+      "type": "Grass/Flying",
+      "gender": "Male",
+      "nature": "Modest",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Overgrow: powers up Grass moves at low HP",
+      "xp": 0,
+      "moves": [
+        [
+          "Astonish",
+          "Ghost",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          "Flinches on AC 15+"
+        ],
+        [
+          "Leafage",
+          "Grass",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          ""
+        ],
+        [
+          "Growl",
+          "Normal",
+          "Status",
+          0,
+          2,
+          "Scene x1",
+          "Lowers enemy Attack by 1d6"
+        ],
+        [
+          "Synthesis",
+          "Grass",
+          "Status",
+          0,
+          0,
+          "Day x1",
+          "Heal 3d6"
+        ]
+      ],
+      "rrStatus": {
+        "other": "",
+        "Burn": false,
+        "Poison": false,
+        "Paralysis": false,
+        "Sleep": false,
+        "Confusion": false,
+        "sleepFails": 0
+      }
+    },
+    {
+      "name": "Phantump",
+      "level": 12,
+      "max": 30,
+      "hp": 30,
+      "stats": [
+        16,
+        7,
+        3,
+        10,
+        5
+      ],
+      "type": "Ghost/Grass",
+      "gender": "Female",
+      "nature": "Adamant",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Natural Cure: cures status on switch out",
+      "xp": 0,
+      "moves": [
+        [
+          "Astonish",
+          "Ghost",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          "Flinches on AC 15+"
+        ],
+        [
+          "Tackle",
+          "Normal",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          ""
+        ],
+        [
+          "Confuse Ray",
+          "Ghost",
+          "Status",
+          0,
+          2,
+          "Scene x2",
+          "Confuses target"
+        ],
+        [
+          "Growth",
+          "Normal",
+          "Status",
+          0,
+          0,
+          "Scene x2",
+          "Adds 1 die to next attack"
+        ]
+      ],
+      "rrStatus": {
+        "other": "",
+        "Burn": false,
+        "Poison": false,
+        "Paralysis": false,
+        "Sleep": false,
+        "Confusion": false,
+        "sleepFails": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1541 @@
+[
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 1,
+    "name": "Magnemite",
+    "level": 14,
+    "maxHP": 35,
+    "currentHP": 35,
+    "attack": 1,
+    "defense": 10,
+    "spAttack": 21,
+    "spDefense": 8,
+    "speed": 2,
+    "pokemonTypes": "Electric / Steel",
+    "ability": "Sturdy",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "N/A",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Thunder Shock",
+        "type": "Electric",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Paralyzes on 15+"
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      },
+      {
+        "name": "Supersonic",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "6",
+        "frequency": "Scene x2",
+        "info": "Confuses target"
+      },
+      {
+        "name": "Thunder Wave",
+        "type": "Electric",
+        "category": "Status",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "Scene x2",
+        "info": "Paralyzes target"
+      }
+    ],
+    "sourceLevel": "11"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 1,
+    "name": "Pawniard",
+    "level": 14,
+    "maxHP": 41,
+    "currentHP": 41,
+    "attack": 18,
+    "defense": 12,
+    "spAttack": 5,
+    "spDefense": 9,
+    "speed": 8,
+    "pokemonTypes": "Dark/Steel",
+    "ability": "Defiant: Once per battle, if an opponent lowers Pawniard's stats, it gains +2 Attack until the battle ends.",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Scratch",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      },
+      {
+        "name": "Feint Attack",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Always hits"
+      },
+      {
+        "name": "Fury Cutter",
+        "type": "Bug",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Hits twice on 18+"
+      },
+      {
+        "name": "Iron Defense",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Increase Def by 1D6"
+      }
+    ],
+    "sourceLevel": "12"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 11,
+    "name": "Koffing",
+    "level": 14,
+    "maxHP": 42,
+    "currentHP": 42,
+    "attack": 13,
+    "defense": 12,
+    "spAttack": 7,
+    "spDefense": 8,
+    "speed": 2,
+    "pokemonTypes": "Poison",
+    "ability": "Levitate (Immune to Ground-type damage)",
+    "nature": "Impish (+Defense, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Poison Gas",
+        "type": "Poison",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "4",
+        "frequency": "Scene x2",
+        "info": "Poisons target"
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Disables held item till EOC"
+      },
+      {
+        "name": "Smokescreen",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Lowers targets Accuracy by 1D6"
+      },
+      {
+        "name": "Clear Smog",
+        "type": "Poison",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Removes stat boosts"
+      }
+    ],
+    "sourceLevel": "10"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 12,
+    "name": "Houndour",
+    "level": 14,
+    "maxHP": 39,
+    "currentHP": 39,
+    "attack": 10,
+    "defense": 6,
+    "spAttack": 19,
+    "spDefense": 7,
+    "speed": 10,
+    "pokemonTypes": "Dark / Fire",
+    "ability": "Flash Fire (Immune to Fire attacks)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "Female",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Ember",
+        "type": "Fire",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Burns target on accuracy role of 18+"
+      },
+      {
+        "name": "Bite",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Flinch on 16+"
+      },
+      {
+        "name": "Howl",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Increase Atk by 1D6"
+      },
+      {
+        "name": "Smog",
+        "type": "Poison",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "4",
+        "frequency": "At-Will",
+        "info": "Poisons on a 17+"
+      }
+    ],
+    "sourceLevel": "12"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 22,
+    "name": "Elgyem",
+    "level": 14,
+    "maxHP": 37,
+    "currentHP": 37,
+    "attack": 1,
+    "defense": 7,
+    "spAttack": 21,
+    "spDefense": 9,
+    "speed": 4,
+    "pokemonTypes": "Psychic",
+    "ability": "Synchronize (If burned, poisoned, or paralyzed, the attacker receives the same condition)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Confusion",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Confuses on AC of 18+"
+      },
+      {
+        "name": "Growl",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "2",
+        "frequency": "Scene x1",
+        "info": "Lowers enemys Attack by 1D6"
+      },
+      {
+        "name": "Psybeam",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "2",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Confuses on AC of 18+"
+      },
+      {
+        "name": "Disable",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Prevents the use of 1 move till EOC"
+      }
+    ],
+    "sourceLevel": "10"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 24,
+    "name": "Klink",
+    "level": 14,
+    "maxHP": 45,
+    "currentHP": 45,
+    "attack": 14,
+    "defense": 21,
+    "spAttack": 9,
+    "spDefense": 5,
+    "speed": 3,
+    "pokemonTypes": "Steel",
+    "ability": "Clear Body (Opponents cannot lower Klink's combat stats)",
+    "nature": "Impish (+Defense, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Vice Grip",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      },
+      {
+        "name": "Charge",
+        "type": "Dark",
+        "category": "Status",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "Scene x1",
+        "info": "Adds +1 die to every electric move"
+      },
+      {
+        "name": "Thunder Shock",
+        "type": "Electric",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Paralyzes on 18+"
+      },
+      {
+        "name": "Bind",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "EOT",
+        "info": "Target can not switch out"
+      }
+    ],
+    "sourceLevel": "12"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 33,
+    "name": "Trubish",
+    "level": 14,
+    "maxHP": 40,
+    "currentHP": 40,
+    "attack": 15,
+    "defense": 9,
+    "spAttack": 7,
+    "spDefense": 7,
+    "speed": 4,
+    "pokemonTypes": "Poison",
+    "ability": "Stench  (10% chance to flinch when landing a damaging attack)",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Pound",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      },
+      {
+        "name": "Poison Gas",
+        "type": "Poison",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "4",
+        "frequency": "Scene x1",
+        "info": "Poisons target"
+      },
+      {
+        "name": "Toxic Spikes",
+        "type": "Poison",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Poisons the next Pokemon swiched in"
+      },
+      {
+        "name": "Acid Spray",
+        "type": "Poison",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Poisons on a 18+"
+      }
+    ],
+    "sourceLevel": "10"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 35,
+    "name": "Solosis",
+    "level": 14,
+    "maxHP": 32,
+    "currentHP": 32,
+    "attack": 4,
+    "defense": 13,
+    "spAttack": 22,
+    "spDefense": 13,
+    "speed": 5,
+    "pokemonTypes": "Psychic",
+    "ability": "Magic Guard (Takes damage only from direct attacks)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "Genderless",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Psywave",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Ignores 2 Sp. Def"
+      },
+      {
+        "name": "Reflect",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Allies gain 1D6 Def"
+      },
+      {
+        "name": "Rollout",
+        "type": "Rock",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "3",
+        "frequency": "At-Will",
+        "info": "Adds +1 die on consecutive uses"
+      },
+      {
+        "name": "Confusion",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Confuses on 18+"
+      }
+    ],
+    "sourceLevel": "12"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 44,
+    "name": "Hoothoot",
+    "level": 14,
+    "maxHP": 40,
+    "currentHP": 40,
+    "attack": 6,
+    "defense": 10,
+    "spAttack": 9,
+    "spDefense": 16,
+    "speed": 6,
+    "pokemonTypes": "Normal/Flying",
+    "ability": "Insomnia (Cannot be put to Sleep)",
+    "nature": "Calm (+Sp. Defense, −Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Confusion",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Confuses on 18+"
+      },
+      {
+        "name": "Hypnosis",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "6",
+        "frequency": "Scene x2",
+        "info": "Puts target to sleep"
+      },
+      {
+        "name": "Reflect",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Allies gain 1D6 Def"
+      },
+      {
+        "name": "Peck",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": ""
+      }
+    ],
+    "sourceLevel": "13"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 44,
+    "name": "Eevee",
+    "level": 14,
+    "maxHP": 34,
+    "currentHP": 34,
+    "attack": 13,
+    "defense": 9,
+    "spAttack": 7,
+    "spDefense": 12,
+    "speed": 14,
+    "pokemonTypes": "Normal",
+    "ability": "Adaptability (Normal-type moves deal +2 damage)",
+    "nature": "Jolly (+Speed, −Sp. Attack)",
+    "gender": "Female",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Swift",
+        "type": "Normal",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "",
+        "frequency": "EOT",
+        "info": "Never misses"
+      },
+      {
+        "name": "Quick Attack",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Attacks first"
+      },
+      {
+        "name": "Bite",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Flinches on 16+"
+      },
+      {
+        "name": "Baby-Doll Eyes",
+        "type": "Fairy",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "2",
+        "frequency": "Scene x2",
+        "info": "Lowers enemy Attack by 1D6"
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 55,
+    "name": "Pidgeotto",
+    "level": 14,
+    "maxHP": 40,
+    "currentHP": 40,
+    "attack": 12,
+    "defense": 10,
+    "spAttack": 7,
+    "spDefense": 10,
+    "speed": 10,
+    "pokemonTypes": "Dark / Fire",
+    "ability": "Keen Eye (Doesn't roll for accuracy)",
+    "nature": "Jolly (+Speed, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Wing Attack",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "2",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": ""
+      },
+      {
+        "name": "Aerial Ace",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "2",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Flinch on 16+"
+      },
+      {
+        "name": "Sand Attack",
+        "type": "Ground",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x2",
+        "info": "Increases target's next 2 Accuracy rolls by 1D6"
+      },
+      {
+        "name": "Gust",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 55,
+    "name": "Porygon",
+    "level": 14,
+    "maxHP": 37,
+    "currentHP": 37,
+    "attack": 8,
+    "defense": 12,
+    "spAttack": 16,
+    "spDefense": 12,
+    "speed": 8,
+    "pokemonTypes": "Normal",
+    "ability": "Download (On entering battle, gains +2 Attack or Sp. Attack, whichever targets the opponent's weaker defense)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Sharpen",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x2",
+        "info": "Add Dx1 to attacks for 2 turns"
+      },
+      {
+        "name": "Psybeam",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "Confuses on 18+"
+      },
+      {
+        "name": "Signal Beam",
+        "type": "Bug",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Flinches on 17+"
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      }
+    ],
+    "sourceLevel": "15"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 66,
+    "name": "Dratini",
+    "level": 14,
+    "maxHP": 34,
+    "currentHP": 34,
+    "attack": 14,
+    "defense": 10,
+    "spAttack": 10,
+    "spDefense": 10,
+    "speed": 10,
+    "pokemonTypes": "Normal",
+    "ability": "Shed Skin (At the end of each turn, roll 1D6. On 5–6, cure a status condition)",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Thunder Wave",
+        "type": "Electric",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x2",
+        "info": "Paralyzes target"
+      },
+      {
+        "name": "Aqua Tail",
+        "type": "Water",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": ""
+      },
+      {
+        "name": "Twister",
+        "type": "Dragon",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Hit's all enemies"
+      },
+      {
+        "name": "Wrap",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Target cannot switch next turn"
+      }
+    ],
+    "sourceLevel": "15"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 67,
+    "name": "Staravia",
+    "level": 14,
+    "maxHP": 45,
+    "currentHP": 45,
+    "attack": 15,
+    "defense": 11,
+    "spAttack": 5,
+    "spDefense": 8,
+    "speed": 13,
+    "pokemonTypes": "Normal / Flying",
+    "ability": "Intimidate (When entering battle, lowers all opposing Pokémon's Attack by 1D4)",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Take Down",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "3",
+        "accuracy": "4",
+        "frequency": "EOT",
+        "info": ""
+      },
+      {
+        "name": "Aerial Ace",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "2",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Flinch on 16+"
+      },
+      {
+        "name": "Double Team",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Next 2 incoming attacks have their Accuracy increased by 1D6"
+      },
+      {
+        "name": "Wing Attack",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "2",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "Target can not switch out"
+      }
+    ],
+    "sourceLevel": "12"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 75,
+    "name": "Riolu",
+    "level": 14,
+    "maxHP": 37,
+    "currentHP": 37,
+    "attack": 15,
+    "defense": 12,
+    "spAttack": 7,
+    "spDefense": 11,
+    "speed": 14,
+    "pokemonTypes": "Fighting",
+    "ability": "Inner Focus (Cannot flinch)",
+    "nature": "",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Quick Attack",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Attacks first"
+      },
+      {
+        "name": "Force Palm",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Paralyze on 16+"
+      },
+      {
+        "name": "Counter",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Returns 1.5x physical damage"
+      },
+      {
+        "name": "Detect",
+        "type": "Fighting",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "EOT",
+        "info": "Blocks the next attack"
+      }
+    ],
+    "sourceLevel": "15"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 76,
+    "name": "Noctowl",
+    "level": 14,
+    "maxHP": 46,
+    "currentHP": 46,
+    "attack": 7,
+    "defense": 11,
+    "spAttack": 13,
+    "spDefense": 14,
+    "speed": 4,
+    "pokemonTypes": "Normal / Flying",
+    "ability": "Insomnia (Cannot be put to Sleep)",
+    "nature": "Calm (+Sp. Defense, −Attack)",
+    "gender": "Female",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Aerial Slash",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "2",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "Flinch on 15+"
+      },
+      {
+        "name": "Reflect",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Allies gain 1D6 Def"
+      },
+      {
+        "name": "Hypnosis",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "6",
+        "frequency": "Scene x2",
+        "info": "Puts target to sleep"
+      },
+      {
+        "name": "Extrasensory",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "2",
+        "accuracy": "3",
+        "frequency": "At-Will",
+        "info": "Flinch on 15+"
+      }
+    ],
+    "sourceLevel": "16"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 84,
+    "name": "Machop",
+    "level": 14,
+    "maxHP": 43,
+    "currentHP": 43,
+    "attack": 18,
+    "defense": 12,
+    "spAttack": 5,
+    "spDefense": 10,
+    "speed": 8,
+    "pokemonTypes": "Fighting",
+    "ability": "Guts (+3 physical damage while affected by a status condition)",
+    "nature": "",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Karate Chop",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "Crit on a 17+"
+      },
+      {
+        "name": "Low Kick",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "+Dx1 agaisnt heavy pokemon"
+      },
+      {
+        "name": "Seismic Toss",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "",
+        "accuracy": "3",
+        "frequency": "Scene x1",
+        "info": "Does 12 fixed damage"
+      },
+      {
+        "name": "Focus Energy",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Critical threshhold reduced by Dx1"
+      }
+    ],
+    "sourceLevel": "15"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 86,
+    "name": "Murkrow",
+    "level": 14,
+    "maxHP": 32,
+    "currentHP": 32,
+    "attack": 16,
+    "defense": 7,
+    "spAttack": 10,
+    "spDefense": 7,
+    "speed": 14,
+    "pokemonTypes": "Dark/Flying",
+    "ability": "Super Luck (Critical hits on accuracy rolls of 17)",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Peck",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": ""
+      },
+      {
+        "name": "Pursuit",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": ""
+      },
+      {
+        "name": "Astonish",
+        "type": "Ghost",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Causes Flinch on an accuracy roll of 15+"
+      },
+      {
+        "name": "Wing Attack",
+        "type": "Flying",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": ""
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 93,
+    "name": "Mienfoo",
+    "level": 14,
+    "maxHP": 39,
+    "currentHP": 39,
+    "attack": 16,
+    "defense": 12,
+    "spAttack": 7,
+    "spDefense": 13,
+    "speed": 13,
+    "pokemonTypes": "Fighting",
+    "ability": "Regenerator (Restores 1D6 HP when switched out, once per battle)",
+    "nature": "",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Low Sweep",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "+2 Speed for 2 turns"
+      },
+      {
+        "name": "Low Kick",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "+Dx1 agaisnt heavy pokemon"
+      },
+      {
+        "name": "Seismic Toss",
+        "type": "Fighting",
+        "category": "Physical",
+        "baseDamage": "",
+        "accuracy": "3",
+        "frequency": "Scene x1",
+        "info": "Does 12 fixed damage"
+      },
+      {
+        "name": "Detect",
+        "type": "Fighting",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "EOT",
+        "info": "Blocks the next attack"
+      }
+    ],
+    "sourceLevel": "15"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 97,
+    "name": "Abra",
+    "level": 14,
+    "maxHP": 25,
+    "currentHP": 25,
+    "attack": 4,
+    "defense": 5,
+    "spAttack": 18,
+    "spDefense": 11,
+    "speed": 16,
+    "pokemonTypes": "Psychic",
+    "ability": "Synchronize (If burned, poisoned, or paralyzed, the attacker receives the same condition)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Confusion",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Confuses on 18+"
+      },
+      {
+        "name": "Psywave",
+        "type": "Psychic",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Ignores 2 Sp. Defense"
+      },
+      {
+        "name": "Teleport",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Escape battle"
+      },
+      {
+        "name": "Reflect",
+        "type": "Psychic",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Allies gain Dx1 Defense for 2 turns"
+      }
+    ],
+    "sourceLevel": "15"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 102,
+    "name": "Shinx",
+    "level": 14,
+    "maxHP": 33,
+    "currentHP": 33,
+    "attack": 15,
+    "defense": 10,
+    "spAttack": 9,
+    "spDefense": 9,
+    "speed": 12,
+    "pokemonTypes": "Fire",
+    "ability": "Intimidate (When entering battle, the opponent loses 2 Attack for 2 turns)",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Spark",
+        "type": "Electric",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Paralyze on 18+"
+      },
+      {
+        "name": "Bite",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Flinch on 16+"
+      },
+      {
+        "name": "Quick Attack",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Attacks first"
+      },
+      {
+        "name": "Leer",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "2",
+        "frequency": "Scene x1",
+        "info": "Lowers targets Defense by 1D6"
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 109,
+    "name": "Meowth",
+    "level": 14,
+    "maxHP": 34,
+    "currentHP": 34,
+    "attack": 14,
+    "defense": 8,
+    "spAttack": 6,
+    "spDefense": 9,
+    "speed": 15,
+    "pokemonTypes": "Normal",
+    "ability": "Pickup (After winning a battle, roll 1D6. On a 6, Meowth finds a small item)",
+    "nature": "Jolly (+Speed, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Bite",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Flinches on 16+"
+      },
+      {
+        "name": "Fake Out",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "Scene x1",
+        "info": "Attacks first; flinch on hit"
+      },
+      {
+        "name": "Pay Day",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "EOT",
+        "info": "Drops $5 in coins when it hits"
+      },
+      {
+        "name": "Fury Swipes",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "4",
+        "frequency": "EOT",
+        "info": "Roll 1D8; on 6+, attack a second time"
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 111,
+    "name": "Phanpy",
+    "level": 14,
+    "maxHP": 42,
+    "currentHP": 42,
+    "attack": 15,
+    "defense": 17,
+    "spAttack": 5,
+    "spDefense": 10,
+    "speed": 8,
+    "pokemonTypes": "Ground",
+    "ability": "Inner Focus (Cannot flinch)",
+    "nature": "Impish (+Defense, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Rollout",
+        "type": "Rock",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "Adds +1 die on consecutive uses"
+      },
+      {
+        "name": "Defense Curl",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Increase Def by Dx1"
+      },
+      {
+        "name": "Body Slam",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "4",
+        "frequency": "EOT",
+        "info": "Does +DMG for active Def & Sp.Def boost"
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": ""
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 119,
+    "name": "Vulpix",
+    "level": 14,
+    "maxHP": 34,
+    "currentHP": 34,
+    "attack": 8,
+    "defense": 9,
+    "spAttack": 16,
+    "spDefense": 13,
+    "speed": 13,
+    "pokemonTypes": "Fire",
+    "ability": "Flash Fire (Immune to Fire attacks)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Ember",
+        "type": "Fire",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Burns target on accuracy role of 18+"
+      },
+      {
+        "name": "Confuse Ray",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "2",
+        "frequency": "Scene x2",
+        "info": "Confuses target"
+      },
+      {
+        "name": "Quick Attack",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx2",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Attacks first"
+      },
+      {
+        "name": "Fire Spin",
+        "type": "Fire",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "3",
+        "frequency": "EOT",
+        "info": "Target can't switch next turn"
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 120,
+    "name": "Houndour",
+    "level": 14,
+    "maxHP": 43,
+    "currentHP": 43,
+    "attack": 11,
+    "defense": 7,
+    "spAttack": 21,
+    "spDefense": 8,
+    "speed": 11,
+    "pokemonTypes": "Dark / Fire",
+    "ability": "Flash Fire (Immune to Fire attacks)",
+    "nature": "Modest (+Sp. Attack, −Attack)",
+    "gender": "Female",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Ember",
+        "type": "Fire",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Burns target on accuracy role of 18+"
+      },
+      {
+        "name": "Bite",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Flinch on 16+"
+      },
+      {
+        "name": "Howl",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x1",
+        "info": "Increase Atk by Dx1"
+      },
+      {
+        "name": "Smog",
+        "type": "Poison",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "4",
+        "frequency": "At-Will",
+        "info": "Poisons on a 17+"
+      }
+    ],
+    "sourceLevel": "12"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 128,
+    "name": "Mareep",
+    "level": 14,
+    "maxHP": 38,
+    "currentHP": 38,
+    "attack": 9,
+    "defense": 10,
+    "spAttack": 17,
+    "spDefense": 12,
+    "speed": 7,
+    "pokemonTypes": "Ground",
+    "ability": "Static \n(On contact, roll 1D6. On a 5+, paralyze attacker)",
+    "nature": "Impish (+Defense, −Sp. Attack)",
+    "gender": "Male",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Thunder Shock",
+        "type": "Electric",
+        "category": "Special",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Paralyzes on 15+"
+      },
+      {
+        "name": "Tackle",
+        "type": "Normal",
+        "category": "Status",
+        "baseDamage": "Dx1",
+        "accuracy": "",
+        "frequency": "AW",
+        "info": ""
+      },
+      {
+        "name": "Quick Attack",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Attacks first"
+      },
+      {
+        "name": "Thunder Wave",
+        "type": "Electric",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x2",
+        "info": "Paralyzes target"
+      }
+    ],
+    "sourceLevel": "14"
+  },
+  {
+    "scene": "DM Pokémon",
+    "sourceRow": 137,
+    "name": "Rockruff",
+    "level": 14,
+    "maxHP": 38,
+    "currentHP": 38,
+    "attack": 17,
+    "defense": 11,
+    "spAttack": 6,
+    "spDefense": 9,
+    "speed": 13,
+    "pokemonTypes": "Dark / Fire",
+    "ability": "Vital Spirit\n (Cannot be put to Sleep)",
+    "nature": "Adamant (+Attack, −Sp. Attack)",
+    "gender": "Female",
+    "status": "Healthy",
+    "moves": [
+      {
+        "name": "Rock Throw",
+        "type": "Rock",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "3",
+        "frequency": "At-Will",
+        "info": ""
+      },
+      {
+        "name": "Bite",
+        "type": "Dark",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "At-Will",
+        "info": "Flinch on 16+"
+      },
+      {
+        "name": "Quick Attack",
+        "type": "Normal",
+        "category": "Physical",
+        "baseDamage": "Dx1",
+        "accuracy": "2",
+        "frequency": "AW",
+        "info": "Attacks first"
+      },
+      {
+        "name": "Sand Attack",
+        "type": "Ground",
+        "category": "Status",
+        "baseDamage": "",
+        "accuracy": "",
+        "frequency": "Scene x2",
+        "info": "Target loses 1D6 accuracy for 2 turns"
+      }
+    ],
+    "sourceLevel": "14"
+  }
+]

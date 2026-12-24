@@ -1,0 +1,206 @@
+{
+  "name": "Kal-el Aush",
+  "level": 3,
+  "money": 1,
+  "ability": "Cinderblight Resilience",
+  "abilityText": "All Pokémon gain +3 to saving throws against status conditions.",
+  "notes": "Accidental child poisoned at birth by parents with cinderblight. Was killed but given second chance at life by the system. Born with fire abilities and heightened sense of danger. Weakened physical stats.",
+  "stats": [
+    0,
+    0,
+    1,
+    0,
+    1
+  ],
+  "bonus": "",
+  "bag": [
+    {
+      "name": "Map of Reepy Row",
+      "qty": 0,
+      "notes": ""
+    },
+    {
+      "name": "Torcoal Lounge Key",
+      "qty": 0,
+      "notes": ""
+    },
+    {
+      "name": "Poké Ball",
+      "qty": 0,
+      "note": ""
+    }
+  ],
+  "party": [
+    {
+      "name": "Quilava",
+      "level": 15,
+      "max": 32,
+      "hp": 32,
+      "stats": [
+        15,
+        8,
+        16,
+        8,
+        5
+      ],
+      "type": "Fire",
+      "gender": "Male",
+      "nature": "",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Blaze (Powers up Fire-type moves when the Pokémon’s HP is low) +2",
+      "xp": 0,
+      "moves": [
+        [
+          "Tackle",
+          "Normal",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          ""
+        ],
+        [
+          "Leer",
+          "Normal",
+          "Status",
+          0,
+          2,
+          "Scene x1",
+          "Lowers targets Defense by 1D6"
+        ],
+        [
+          "Flame Wheel",
+          "Fire",
+          "Physical",
+          2,
+          4,
+          "EOT",
+          "Burns target on accuracy roll of 15+"
+        ],
+        [
+          "Ember",
+          "Fire",
+          "Special",
+          1,
+          2,
+          "At-Will",
+          "Burns target on accuracy roll of 18+"
+        ]
+      ],
+      "rrStatus": {
+        "Burn": false,
+        "Poison": false,
+        "Paralysis": false,
+        "Sleep": false,
+        "Confusion": false,
+        "sleepFails": 0
+      }
+    },
+    {
+      "name": "Darkrai",
+      "level": 18,
+      "max": 85,
+      "hp": 85,
+      "stats": [
+        10,
+        13,
+        18,
+        14,
+        15
+      ],
+      "type": "Dark",
+      "gender": "",
+      "nature": "Timid (+Speed, −Attack)",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Bad Dreams (Sleeping Pokémon lose 1D6 HP at the end of their turn)",
+      "xp": 0,
+      "moves": [
+        [
+          "Ominous Wind",
+          "Ghost",
+          "Special",
+          2,
+          2,
+          "At-Will",
+          "AC 18+: +2 Sp. Attack"
+        ],
+        [
+          "Dark Pulse",
+          "Dark",
+          "Special",
+          1,
+          3,
+          "EOT",
+          "Hits everyone",
+          ""
+        ],
+        [
+          "Hypnosis",
+          "Psychic",
+          "Status",
+          0,
+          6,
+          "Scene x2",
+          "Puts target to sleep"
+        ],
+        [
+          "Dream Eater",
+          "Psychic",
+          "Special",
+          2,
+          3,
+          "EOT",
+          "Only hits sleeping targets; heals Darkrai for half damage dealt"
+        ]
+      ],
+      "rrStatus": {
+        "other": "",
+        "Burn": false,
+        "Poison": false,
+        "Paralysis": false,
+        "Sleep": false,
+        "Confusion": false,
+        "sleepFails": 0
+      }
+    }
+  ],
+  "_rrBattle": {
+    "enemy": {
+      "name": "Pawniard",
+      "level": 12,
+      "def": 6,
+      "spdef": 6,
+      "hp": 0,
+      "max": 30,
+      "atk": 8,
+      "spatk": 6
+    },
+    "current": null,
+    "selected": 0,
+    "round": 1,
+    "used": {},
+    "logs": [],
+    "removed": true,
+    "enemyUsed": {},
+    "statusTurn": 0,
+    "partyMeta": [
+      {
+        "start": null,
+        "end": null,
+        "curl": 0
+      },
+      {
+        "start": null,
+        "end": null,
+        "curl": 0
+      }
+    ],
+    "enemyMeta": {
+      "start": null,
+      "end": null,
+      "curl": 0
+    }
+  }
+}

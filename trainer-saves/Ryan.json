@@ -1,0 +1,107 @@
+{
+  "name": "Peace",
+  "level": 2,
+  "money": 50,
+  "ability": "Adrenaline Rush",
+  "abilityText": "Below 50% HP gain +3 Speed and +3 damage on all attacks.",
+  "notes": "",
+  "stats": [
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "bonus": "",
+  "bag": [
+    {
+      "name": "Spyglass",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "name": "Poké Ball",
+      "qty": 0,
+      "note": ""
+    },
+    {
+      "name": "Oran Berry",
+      "qty": 0,
+      "note": ""
+    },
+    {
+      "name": "Sitrus Berry",
+      "qty": 0,
+      "note": ""
+    }
+  ],
+  "party": [
+    {
+      "name": "Froggadier",
+      "level": 15,
+      "max": 34,
+      "hp": 34,
+      "stats": [
+        5,
+        11,
+        16,
+        12,
+        5
+      ],
+      "type": "Water",
+      "gender": "Male",
+      "nature": "Timid",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Torrent: +2 to Water moves at low HP",
+      "xp": 0,
+      "moves": [
+        [
+          "Water Pulse",
+          "Water",
+          "Special",
+          2,
+          4,
+          "EOT",
+          "Confuses on AC 15+"
+        ],
+        [
+          "Bubble",
+          "Water",
+          "Special",
+          1,
+          2,
+          "At-Will",
+          ""
+        ],
+        [
+          "Water Shuriken",
+          "Water",
+          "Special",
+          1,
+          2,
+          "EOT",
+          "Roll 1d8; on 6+ attack a second time"
+        ],
+        [
+          "Double Team",
+          "Normal",
+          "Status",
+          0,
+          0,
+          "Scene x1",
+          "Next 2 incoming attacks have accuracy increased by 1d6"
+        ]
+      ],
+      "rrStatus": {
+        "other": "",
+        "Burn": false,
+        "Poison": false,
+        "Paralysis": false,
+        "Sleep": false,
+        "Confusion": false,
+        "sleepFails": 0
+      }
+    }
+  ]
+}

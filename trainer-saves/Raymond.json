@@ -1,0 +1,175 @@
+{
+  "name": "Seymour Goonstien",
+  "level": 2,
+  "money": 20,
+  "ability": "Chivalrous Fury",
+  "abilityText": "When an allied female Pokémon takes damage, its next damaging attack gains +3 damage against that attacker.",
+  "notes": "",
+  "stats": [
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "bonus": "",
+  "bag": [
+    {
+      "name": "Potion",
+      "qty": 1,
+      "note": "10 HP"
+    },
+    {
+      "name": "Poké Ball",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "name": "Locket",
+      "qty": 1,
+      "note": ""
+    },
+    {
+      "name": "Dive Ball",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "name": "Oran Berry",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "name": "Municipal Access Keycard",
+      "qty": 1,
+      "note": ""
+    }
+  ],
+  "party": [
+    {
+      "name": "Munchlax",
+      "level": 14,
+      "max": 38,
+      "hp": 38,
+      "stats": [
+        15,
+        14,
+        3,
+        12,
+        6
+      ],
+      "type": "Normal",
+      "gender": "Female",
+      "nature": "Adamant",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Thick Fat: reduced damage from Ice and Fire",
+      "xp": 3,
+      "moves": [
+        [
+          "Body Slam",
+          "Normal",
+          "Physical",
+          1,
+          4,
+          "EOT",
+          "Bonus damage for active Defense and Sp. Defense boosts"
+        ],
+        [
+          "Lick",
+          "Ghost",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          "Paralyzes on AC 15+"
+        ],
+        [
+          "Defense Curl",
+          "Normal",
+          "Status",
+          0,
+          0,
+          "Scene x1",
+          "Increase Defense by 1d8"
+        ],
+        [
+          "Rest",
+          "Normal",
+          "Status",
+          0,
+          0,
+          "Day x1",
+          "Heal 3d6"
+        ]
+      ],
+      "rrStatus": {
+        "other": "",
+        "Burn": false,
+        "Poison": false,
+        "Paralysis": false,
+        "Sleep": false,
+        "Confusion": false,
+        "sleepFails": 0
+      }
+    },
+    {
+      "name": "Bronzor",
+      "level": 12,
+      "max": 31,
+      "hp": 31,
+      "stats": [
+        9,
+        11,
+        10,
+        7,
+        5
+      ],
+      "type": "Steel/Psychic",
+      "gender": "Male",
+      "nature": "Relaxed",
+      "status": "Healthy",
+      "item": "",
+      "ability": "Levitate: immune to Ground-type damage",
+      "xp": 0,
+      "moves": [
+        [
+          "Confusion",
+          "Psychic",
+          "Special",
+          1,
+          2,
+          "At-Will",
+          "Confuses on AC 18+"
+        ],
+        [
+          "Tackle",
+          "Normal",
+          "Physical",
+          1,
+          2,
+          "At-Will",
+          ""
+        ],
+        [
+          "Hypnosis",
+          "Psychic",
+          "Status",
+          0,
+          6,
+          "Scene x2",
+          "Puts target to sleep"
+        ],
+        [
+          "Confuse Ray",
+          "Ghost",
+          "Status",
+          0,
+          2,
+          "Scene x2",
+          "Confuses target"
+        ]
+      ]
+    }
+  ]
+}
